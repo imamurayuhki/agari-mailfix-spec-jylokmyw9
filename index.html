@@ -1,0 +1,1669 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>メール講座 修正指示書（ヨシさんフィードバック反映）</title><style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#1c2b3f;--sub:#52637a;--navy:#17406d;--orange:#c65a11;--line:#d5dfea;--soft:#e9f0f8;--warm:#fff2e6;color-scheme:light;--f:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.8 var(--f);margin:0}
+main{max-width:760px;margin:auto;padding:28px max(14px,env(safe-area-inset-right,0px)) 60px max(14px,env(safe-area-inset-left,0px));display:grid;gap:38px}
+section{min-width:0}
+h1{font-size:clamp(22px,5.4vw,32px);line-height:1.4;margin:0 0 10px;color:var(--navy)}
+h2{font-size:21px;line-height:1.45;margin:0 0 14px;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:6px}
+h3{font-size:17px;line-height:1.5;margin:6px 0 8px;overflow-wrap:anywhere}
+h4{font-size:16px;margin:18px 0 6px;color:var(--navy)}
+p{margin:0 0 10px;overflow-wrap:anywhere}
+.k{color:var(--orange);font-weight:700;margin:0 0 6px;font-size:14px}
+.meta{color:var(--sub);font-size:14px}
+.want{background:var(--warm);padding:16px;border:2px solid var(--orange)}
+.sum{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+.sum th,.sum td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;background:#fff}
+.sum th{background:var(--soft);white-space:nowrap}
+ol,ul{margin:0 0 10px;padding-left:1.4em}li{margin:4px 0;overflow-wrap:anywhere}
+.toc{background:var(--card);border:1px solid var(--line);padding:12px 16px;font-size:15px}
+.toc a{color:var(--navy)}
+.card,.chk,.dec{background:var(--card);border:1px solid var(--line);padding:14px;margin:0 0 16px;min-width:0}
+.card header{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.no{font-weight:700;color:#fff;background:var(--navy);padding:0 8px;font-size:14px}
+.pri{font-weight:700;font-size:13px;padding:0 8px;border:1px solid}
+.p0{color:#b3261e;border-color:#b3261e;background:#fdecea}.p1{color:var(--orange);border-color:var(--orange);background:var(--warm)}.p2{color:var(--sub);border-color:var(--sub);background:var(--soft)}
+.g{font-size:13px;color:var(--sub)}
+.part{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.pl{font-weight:700;color:var(--navy);margin:0 0 4px}
+.tgt{margin:0 0 6px;font-size:14px;color:var(--sub)}
+.tgt dt{font-weight:700;float:left;margin-right:.6em}.tgt dd{margin:0}
+.id{display:inline-block;font-size:12.5px;line-height:1.6;padding:0 6px;margin:2px 4px 2px 0;border:1px solid var(--navy);color:var(--navy);background:#fff}
+.lb{font-weight:700;font-size:14px;margin:8px 0 3px;color:var(--navy)}
+pre{margin:0 0 6px;padding:10px 12px;font:14px/1.7 var(--f);white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-all;border-left:4px solid}
+.cur{background:#fff6f0;border-color:var(--orange)}.cur.none{color:var(--sub)}
+.aft{background:#eef5fc;border-color:var(--navy)}
+.kd{font-size:12px;font-weight:700;padding:0 6px;border:1px solid;margin-left:4px}
+.kd.y{color:#0b6b3a;border-color:#0b6b3a;background:#e8f6ee}.kd.d{color:var(--orange);border-color:var(--orange);background:var(--warm)}.kd.k{color:var(--sub);border-color:var(--sub)}.kd.o{color:var(--sub);border-color:var(--sub);background:var(--soft)}
+.cp{font:12px var(--f);margin-left:6px;padding:0 8px;border:1px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;min-height:26px}
+.ys,.nt{font-size:13.5px;color:#0b6b3a;margin:2px 0 4px}.nt{color:var(--sub)}
+.rs,.mm{font-size:14.5px;margin:8px 0 2px}.mm{color:var(--sub)}
+details{margin-top:8px}summary{cursor:pointer;color:var(--navy);font-weight:700;font-size:14px}
+.sc{overflow-x:auto;border:1px solid var(--line);background:#fff;margin:0 0 12px;-webkit-overflow-scrolling:touch}
+.sc table{border-collapse:collapse;font-size:13.5px;line-height:1.6;min-width:560px;width:100%}
+.sc th,.sc td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;min-width:6em}
+.sc th{background:var(--soft);position:sticky;top:0}
+.sc td:first-child,.sc th:first-child{position:sticky;left:0;background:#fff;min-width:7em;font-weight:700}
+.sc th:first-child{background:var(--soft)}
+table.map{min-width:700px}.sc table.wrap{min-width:0}.sc table.wrap td:first-child,.sc table.wrap th:first-child{position:static}
+.mk{font-size:12px;font-weight:700;padding:0 6px;border:1px solid}.mk.y{color:var(--orange);border-color:var(--orange);background:var(--warm)}.mk.n{color:var(--sub);border-color:var(--line)}
+.bo,.bt,.bx{display:inline-block;font-weight:700;padding:0 10px;border:2px solid;font-size:17px}
+.bo{color:#0b6b3a;border-color:#0b6b3a}.bt{color:var(--orange);border-color:var(--orange)}.bx{color:#b3261e;border-color:#b3261e}
+.dec ul{list-style:none;padding:0}.dec li{padding:6px 8px;border:1px solid var(--line);margin:6px 0}.dec li.rec{border-color:var(--orange);background:var(--warm)}
+.star{font-size:12px;color:#fff;background:var(--orange);padding:0 6px;font-weight:700}
+.note{background:var(--soft);padding:10px 12px;font-size:14.5px}
+@media (max-width:420px){body{font-size:15.5px}h2{font-size:19px}.card,.chk,.dec{padding:11px}}
+</style></head><body><main>
+<header id="top"><p class="k">しゅーさん・今村さん向け　修正指示書</p><h1>メール講座 修正指示書（ヨシさんフィードバック反映）</h1>
+<p class="meta">対象：セッション予約者向け限定メール講座（A 12通・B 15通・C 23通）／招待LINE①②③／登録完了LINE④／招待状ページ／登録完了ページ<br>作成日：2026-12-02（タイ時間）　読者：しゅーさん、今村さん</p>
+<p>ヨシさんの回答7項目と言い回し6件を、シートの現行文面のどこに当てるかを、そのまま貼れる形にまとめました。<b>この指示書では、シート・UTAGE・LINEには何も反映していません。</b></p>
+<div class="want"><b>どこを何件直すか（カード56件）</b>
+<table class="sum"><thead><tr><th>優先度</th><th>件数</th><th>主な内容</th></tr></thead><tbody>
+<tr><td>高</td><td>25件</td><td>招待状・LINEの期限と本数／「あなたへ」／ヨシさんの言い回し／声の震え／A短-3と総括／既存予約者向けLINE／不安をあおる文のうち強いもの</td></tr>
+<tr><td>中</td><td>17件</td><td>署名／セッションとの重なり／トーン調整（年収・振り返り・テーマ名の「逆効果」）／LINE②の確認</td></tr>
+<tr><td>低</td><td>14件</td><td>変更なしの判断（ヨシさん本人の言葉など）と、任意の和らげ案</td></tr>
+</tbody></table><p class="meta">内訳：実際に直すカード 44件／変更なしと判断したカード 7件／任意の案 5件。対象は50通のメール＋LINE4通＋招待状＋完了ページの全56行。署名の追加だけの行が18行、署名以外の本文修正がある行が38行です（チェックマップ参照）。</p></div>
+<nav class="toc"><b>目次</b><ol><li><a href="#s1">まず読む</a></li><li><a href="#s2">修正一覧</a></li><li><a href="#s3">設定チェックリスト</a></li><li><a href="#s4">チェックマップ</a></li><li><a href="#s5">しゅーさんと決めること</a></li><li><a href="#s6">反映の手順メモ</a></li></ol></nav></header>
+<section id="s1"><h2>1　まず読む：直し方の原則</h2><ol>
+<li>すでに有料セッションを申し込んだ人に送る文です。不安や危機感をあおる断定は、いまの状況の説明と「変われる可能性」に置き換えます。</li>
+<li>ヨシさんの文言は一字一句そのまま使います。足した文は「（案）」と表示しています。</li>
+<li>講座の核（鍵・火災報知器の誤作動・割り箸）の意味は変えません。ヨシさん本人や受講生の言葉（Oさん・Nさん・Kさんなど）も変えません。</li>
+<li>直す箇所だけ直し、各通の構成は変えません。「現状の文言」は現行シートからの引用なので、検索して見つけてください。</li>
+<li>書き方のルールは現行どおりです：メールは絵文字なし・1行16字前後、LINEは1行14字以内、【】の使い方も現行に合わせ、1通に1つのお願い。「「あがる」だけで書かない」「講座名は略さない」「返信してください は書かない」。</li>
+<li>「文章を足す」カードは、足す位置を「対象」に書いています。同じ文が A／B／C に重複している箇所は、適用先一覧に全通を載せました。</li>
+<li>表示が長い箇所は画面幅で折り返して見えますが、コピーボタンで貼ると元の改行になります。</li>
+</ol></section>
+<section id="s2"><h2>2　修正一覧</h2><p>優先度（高→中→低）の順です。カード番号は #01 から通しで振っています。「理由」の頭の丸数字（①〜⑦）は、ヨシさんの回答の項目番号です。「適用先」のIDはシートのIDです。</p>
+<h4>先に見る表①：ヨシさんの言い回し6件は、現行にあるか</h4><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class="wrap"><thead><tr><th>ヨシさんの言い回し</th><th>現行にあるか</th><th>どこに（近い文）</th><th>カード</th></tr></thead><tbody><tr><td>「動画を見たのに、本番は変わらない？」</td><td>実在</td><td>LINE②の通知2行（invite_all.md）</td><td>#20</td></tr><tr><td>「避けるたびに、もう失っていました」</td><td>実在（件名のみ）</td><td>A-3・B-2①・C-2①の件名。本文は別の言い方（「避ける度に、」「もう失い続けている」）</td><td>#21　#17</td></tr><tr><td>「その対処、全部『逆』だったかもしれません」</td><td>実在（C-8①の件名のみ。現行の括弧は「逆」）</td><td>C-8①の件名。本文にも「実は、それ全部、逆だったかもしれません。」</td><td>#22　#18</td></tr><tr><td>「本気で向き合う人ほど変わる」</td><td>現行には無い（設計メモ段階の表現）</td><td>近い現行文：A-8「自分で向き合った人から、変わり始めます。」、A-1ほか「自分の場面に重ねて見る人ほど、変わっていきます。」</td><td>#41</td></tr><tr><td>「あと2時間で閉じます」</td><td>一字一句は無い（近い文あり）</td><td>LINE③の通知「あと2時間で、招待状を閉じます。」、本文「あと2時間で、ご招待が終了となります。」</td><td>#07</td></tr><tr><td>「震えるのは気持ちではなく筋肉」</td><td>一字一句は無い（近い文あり）</td><td>A-1「震えているのは、声を出すための筋肉です。」、A-9・A短-3「声の震えが、気持ちではなく、【筋肉の鍵】だということも。」ほか</td><td>#23〜#42</td></tr></tbody></table></div>
+<h4>先に見る表②（d）肩書きの全出現箇所</h4><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class=""><thead><tr><th>場所</th><th>現行の表記</th><th>ヨシさんの使い分け</th><th>判定</th><th>対応</th></tr></thead><tbody><tr><td>LINE④ 本文の枠</td><td>元NHKアナと学ぶ／あがり症の鍵を外す／無料／限定メール講座</td><td>LINE＝元NHKアナ</td><td>○</td><td>変更なし</td></tr><tr><td>LINE①②③</td><td>肩書き・署名なし（LINE②に「私がNHKの32年間」の一文のみ）</td><td>LINE＝元NHKアナ</td><td>△</td><td>#28 署名を1行足す</td></tr><tr><td>招待状ページ 冒頭</td><td>元NHKエグゼクティブアナウンサー／ヨシより</td><td>正式署名</td><td>○</td><td>変更なし</td></tr><tr><td>招待状ページ 講座名の枠</td><td>元NHKアナと学ぶ／【あがり症の鍵を外す】／無料／限定メール講座</td><td>ページ名＝元NHKアナ</td><td>○</td><td>変更なし</td></tr><tr><td>招待状ページ 末尾の署名</td><td>元NHKエグゼクティブアナウンサー／ヨシより</td><td>正式署名</td><td>○</td><td>変更なし</td></tr><tr><td>登録完了ページ 見出し</td><td>元NHKアナと学ぶ／あがり症の鍵を外す／無料／限定メール講座</td><td>ページ名＝元NHKアナ</td><td>○</td><td>変更なし</td></tr><tr><td>メール本文の講座名（A-1・A-9・A短-1・A短-3・B-1①・B-8①・C-1①・C-11①・C-12の9通）</td><td>元NHKアナと学ぶ　あがり症の鍵を外す限定講座</td><td>講座名＝元NHKアナ</td><td>○</td><td>変更なし。改行位置・全角スペースの有無が通ごとに違うだけ（C-11①は「学ぶ」の直後に空きなし、B-8①・C-12は2行目の頭に全角スペース）</td></tr><tr><td>メール本文の最後（全50通）</td><td>署名なし</td><td>正式署名</td><td>△</td><td>#29（総括4通）・#30（その他46通）</td></tr><tr><td>招待状LPのページ名</td><td>元NHKアナ ヨシからの手紙（SOURCES.mdの記載。実物は未確認）</td><td>ページ名＝元NHKアナ</td><td>○（資料上）</td><td>変更なし</td></tr><tr><td>封筒の小さな2行</td><td>元NHKエグゼクティブアナウンサー／ヨシより（invite_letter_daihon_1127.md。実物は未確認）</td><td>正式署名</td><td>○（資料上）</td><td>変更なし</td></tr><tr><td>メールの差出人名・LINE公式アカウント名</td><td>資料に記載なし</td><td>—</td><td>未確認</td><td>チェックリスト5で確認</td></tr></tbody></table></div>
+<h4>先に見る表③（e）各コースの総括は、ヨシさんの2つのメッセージを含むか</h4><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class="wrap"><thead><tr><th>総括</th><th>「あがる自分を否定しなくていい」</th><th>「自分にも変われる可能性がある」</th><th>追加するカード</th></tr></thead><tbody><tr><td>A短-3（3通コース）</td><td>「あなたがダメだから ではありません」はある（間接）</td><td>無い（「自分で変えていく始まりの日」まで）</td><td>#10（完成文）</td></tr><tr><td>A-9（Aの総括）</td><td>同上</td><td>無い</td><td>#11</td></tr><tr><td>B-8①（Bの総括＝B-15）</td><td>同上。途中のB-7①に「人前であがっても、いいんです」の回がある</td><td>無い</td><td>#11</td></tr><tr><td>C-12（Cの総括＝C-23）</td><td>同上。途中のC-10①に同じ回がある</td><td>無い</td><td>#11</td></tr></tbody></table></div>
+<h4>先に見る表④（f）既存予約者に送るときの課題</h4><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class="wrap"><thead><tr><th>課題</th><th>何が起きるか</th><th>案</th></tr></thead><tbody><tr><td>招待状ページ・LINE①の期限</td><td>「ご予約日の翌日22時まで」は既存予約者にはすでに過ぎている</td><td>既存用に招待状ページを複製して期限だけ差し替える（#13）＋既存用LINE①（#12）</td></tr><tr><td>対象の線引き</td><td>LINE①は「予約した日から4日以上」。既存予約者は「予約日」ではなく、送る日から数えて残り日数が必要</td><td>送る日から数えて残り4日以上を、手動ラベル（えりさん 11/26：自動絞り込みは不可）で選ぶ。送る日の翌日に登録すると、残りが1日減る</td></tr><tr><td>LINE②・③の「今夜22時」</td><td>送る日の翌日12時・20時に出せば、そのまま正しい</td><td>変更なし（#27）</td></tr></tbody></table></div>
+<h4>先に見る表⑤（c）「あなたへ」の現状確認</h4><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class="wrap"><thead><tr><th>場所</th><th>現状</th><th>判定</th></tr></thead><tbody><tr><td>招待状ページのタイトル・封筒の宛名</td><td>invite_letter_daihon_1127.md と flow_spec に「宛名：あなたへ」。招待状文案の冒頭は「A letter for you」</td><td>○（資料上）。実物ページは未確認</td></tr><tr><td>LINE①の%line_name%さん</td><td>あり（「%line_name%さん、」）</td><td>×（#08で直す）</td></tr><tr><td>LINE②</td><td>宛名なし（%line_name%は入っていない）</td><td>○　足すかは任意（#09の補足）</td></tr><tr><td>LINE③の%line_name%さん</td><td>あり（「%line_name%さん、」）</td><td>×（#09で直す）</td></tr><tr><td>LINE④・登録完了ページ</td><td>宛名なし</td><td>○</td></tr><tr><td>メール本文の「%name%さん」</td><td>全50通の1行目。空欄のとき「さん」だけになる恐れ（未確認）</td><td>△　決めること D3</td></tr></tbody></table></div>
+<h3 class="gh">優先度：高</h3>
+<article class="card" id="c01">
+<header><span class="no">#01</span><span class="pri p0">高</span><span class="g">(a) 本数表記</span></header>
+<h3>招待状ページ：本数の表記</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案「本　数」の値<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">3〜11通（日数によって異なります）</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">3〜23通（セッションまでの日数によって異なります）</pre>
+</div>
+<p class="rs"><b>理由</b>　①「3〜23通（セッションまでの日数によって異なります）でお願いします」。現行の3〜11通は実際の通数（A短3／A9／B15／C23）と合っていません。</p>
+</article>
+<article class="card" id="c02">
+<header><span class="no">#02</span><span class="pri p0">高</span><span class="g">(a) 本数表記</span></header>
+<h3>招待状ページ：「数より、当日まで少しずつ深める特別な講座」の一文を足す</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案「そんな思いから、セッションをご予約の方だけに、」の直後（「3つのこと」の前）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">トライアルコースをさらに深掘りした
+【特別限定メール講座】を
+ご用意しました。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">トライアルコースをさらに深掘りした
+【特別限定メール講座】を
+ご用意しました。
+
+届く数の多さより、
+当日まで少しずつ
+理解を深めていく、
+特別な講座です。</pre>
+</div>
+<p class="rs"><b>理由</b>　①「本数の多さよりも、セッション当日まで少しずつ理解を深めていただくための特別な講座であることが伝わると嬉しい」。後半4行は（案）です。</p>
+<p class="mm"><b>補足</b>　「3〜23通」は数字が大きく見えるので、数字を出す直前の本文側で意味づけを先に読ませる位置にしています。</p>
+</article>
+<article class="card" id="c03">
+<header><span class="no">#03</span><span class="pri p0">高</span><span class="g">(b) 期限の統一</span></header>
+<h3>招待状ページ：冒頭の「48時間限定」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案 冒頭（ヨシより の下）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">48時間限定の無料特別ご案内</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">ご予約日の翌日22時までの
+無料特別ご案内</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「ご予約日の翌日22時まで」</p>
+</div>
+<p class="rs"><b>理由</b>　②「実際の締切に合わせて統一」「招待状ページは『ご予約日の翌日22時まで』」。「48時間」は実際の締切と合っていません。</p>
+<p class="mm"><b>補足</b>　ページ側に赤札や特大「48時間」の画像・デザインがある場合は、そこも同じ表記に直します（資料の台本には「特大・赤の48時間」とありますが、実物ページは未確認）。</p>
+</article>
+<article class="card" id="c04">
+<header><span class="no">#04</span><span class="pri p0">高</span><span class="g">(b) 期限の統一</span></header>
+<h3>招待状ページ：「受け取り期限」の欄</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案「受け取り期限」の値<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">このご案内から48時間以内</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">ご予約日の翌日22時まで</pre>
+</div>
+<p class="rs"><b>理由</b>　②「いつ開いても誤解が生じないように『ご予約日の翌日22時まで』とするのがよい」。日付が動く言い方（○時間以内）をやめます。</p>
+<p class="mm"><b>補足</b>　「ご予約日の翌日」と固定した言い方なので、いつ開いても基準が変わりません。ただし、すでに予約済みの人には当てはまりません（→ #13・#43）。</p>
+</article>
+<article class="card" id="c05">
+<header><span class="no">#05</span><span class="pri p0">高</span><span class="g">(b) 期限の統一</span></header>
+<h3>招待状ページ：P.S. の「48時間限定」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案 P.S.（最後）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">今回のご案内は48時間限定です。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">今回のご案内は、
+ご予約日の翌日22時までです。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「ご予約日の翌日22時まで」</p>
+</div>
+<p class="rs"><b>理由</b>　②期限表記の統一。</p>
+</article>
+<article class="card" id="c06">
+<header><span class="no">#06</span><span class="pri p0">高</span><span class="g">(b) 期限の統一</span></header>
+<h3>LINE①：期限「明日の22時まで」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE①本文（「下のボタンから」の前）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">受け取りは明日の22時までです。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">受け取りは、
+ご予約日の翌日
+22時までです。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「ご予約日の翌日22時まで」</p>
+</div>
+<p class="rs"><b>理由</b>　②期限表記の統一。LINE①は予約の1時間後に届くので、日付をまたぐ（23時台に予約→翌0時台に届く）と「明日の22時」が1日ずれて読めます。</p>
+<p class="mm"><b>補足</b>　「ご予約日の翌日22時」と固定すると、何時に届いても同じ時刻を指します。</p>
+</article>
+<article class="card" id="c07">
+<header><span class="no">#07</span><span class="pri p0">高</span><span class="g">(b) 期限の統一</span></header>
+<h3>LINE③：「あと2時間で…」をヨシさん案に差し替え（通知・本文・締めの一文）</h3>
+<div class="part">
+<p class="pl">①　LINE③ 通知2行</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE③</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">あと2時間で、
+招待状を閉じます。</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あなたへの特別なご招待は、
+今夜22時までです</pre>
+</div>
+<div class="part">
+<p class="pl">②　LINE③ 本文の冒頭</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE③</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">あと2時間で、
+ご招待が終了となります。</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あなたへの特別なご招待は、
+今夜22時までです。</pre>
+</div>
+<div class="part">
+<p class="pl">③　LINE③ 本文の最後（「下のボタンから」の前）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE③</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">今夜22時で受付終了です。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">今夜22時までに、
+お受け取りください。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤言い回し「あと2時間で閉じます」→「あなたへの特別なご招待は、今夜22時までです」。現行は「あと2時間で、招待状を閉じます。」（通知）と「あと2時間で、ご招待が終了となります。」（本文）で、ヨシさんの引用そのままの文は現行にありません。</p>
+<p class="mm"><b>補足</b>　LINE③は予約の翌日20時に届くので「今夜22時」は常に正しい（翌日22時＝その日の夜）。本文の冒頭が差し替わると、すぐ下の宛名「あなたへ、」（#08）と近くなります。気になる場合は宛名行を「ヨシより、」にする案もあります（しゅーさん判断）。</p>
+</article>
+<article class="card" id="c08">
+<header><span class="no">#08</span><span class="pri p0">高</span><span class="g">(c) 「あなたへ」</span></header>
+<h3>LINE①：宛名「%line_name%さん、」を「あなたへ、」に</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE①本文（冒頭の下）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">%line_name%さん、
+
+セッションのお申し込み、
+ありがとうございます。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あなたへ、
+
+セッションのお申し込み、
+ありがとうございます。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「あなたへ」</p>
+</div>
+<p class="rs"><b>理由</b>　③「『あなたへ』で問題ありません。むしろ、私から個人的に手紙が届くような温かみ」。11/29の方針（%line_name%なし）にシートが追いついていません。</p>
+<p class="mm"><b>補足</b>　手紙の温かさは宛名と署名（#28）で出す形にして、本文の構成は変えていません。</p>
+</article>
+<article class="card" id="c09">
+<header><span class="no">#09</span><span class="pri p0">高</span><span class="g">(c) 「あなたへ」</span></header>
+<h3>LINE③：宛名「%line_name%さん、」を「あなたへ、」に</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE③本文（冒頭の下）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE③</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">%line_name%さん、
+
+せっかく受ける
+1回のセッション。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あなたへ、
+
+せっかく受ける
+1回のセッション。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「あなたへ」</p>
+</div>
+<p class="rs"><b>理由</b>　③同上。LINE②には%line_name%が入っていません（現行は宛名なし）。</p>
+<p class="mm"><b>補足</b>　LINE②にも冒頭「あなたへ、」を足すかは任意です（足すなら「昨日の【ご予約限定のご招待状】は」の前に1行）。</p>
+</article>
+<article class="card" id="c10">
+<header><span class="no">#10</span><span class="pri p0">高</span><span class="g">(e) 3通コースと総括</span></header>
+<h3>A短-3（3通コースの総括）：ヨシさんの2つのメッセージを入れた完成文</h3>
+<div class="part">
+<p class="pl">①　A短-3 本文（上のほう）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A短-3</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">声の震えが、気持ちではなく、
+【筋肉の鍵】だということも。
+
+もう知っているのに。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">声の震えには、
+筋肉の緊張も深く
+関係していることも。
+
+もう知っているのに。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「声の震えには、筋肉の緊張も深く関係して」</p>
+</div>
+<div class="part">
+<p class="pl">②　A短-3 本文（「震えるのは、あなたがダメだから〜」の下）。※現行の「先に延ばし続けたら」と「仕事や収入の差」の2段落をこの中で置き換えています</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A短-3</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">体がまだ、
+その1回を知らないだけなんです。
+
+では、その1回を先に延ばし続けたら、
+どうなるでしょう？
+
+避けた1回は、何年も積み重なって、
+仕事や収入の差になっていきます。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">体がまだ、
+その1回を知らないだけなんです。
+
+あがってしまう自分を、
+否定しなくていいんです。
+
+その自分も受け入れたまま、
+自分らしく人前に立つ。
+
+あなたにも、
+変われる可能性があります。
+
+では、これまでの1回ずつは、
+どう変えていけるでしょう？
+
+これからは、
+目の前のチャンスを
+自分のものに。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「これからは、目の前のチャンスを自分のものに」</p>
+</div>
+<p class="rs"><b>理由</b>　⑤「短い3通のコースでも、『あがる自分を否定しなくていい』『自分にも変われる可能性がある』というメッセージは、総括などに盛り込んでほしい」。A短-3には現行どちらもありません。「仕事や収入の差」は、A短では年収のメールを送っていないため、ここで初めて出てくる不安材料になっていました。</p>
+<p class="mm"><b>補足</b>　A短の人は、動画1本（割り箸）しか見ていません。そのため、追加文は「知識」ではなく「自分を否定しなくていい／変われる可能性がある」という気持ちの話に絞っています。</p>
+<details><summary>A短-3 の完成全文（#10の置き換えに、同じ通に当たる他のカードもすべて当てた結果）</summary><pre class="aft">%name%さん
+
+ここまでの動画と音声、
+最後まで見てくださって、
+ありがとうございました。
+
+「元NHKアナと学ぶ
+あがり症の鍵を外す限定講座」は、
+このお便りで最後です。
+
+
+最後に、
+ひとつだけ聞かせてください。
+
+もし来週、
+みんなの前で話すことになったら。
+
+心臓は、
+静かなままでいられそうですか？
+
+
+声の震えには、
+筋肉の緊張も深く
+関係していることも。
+
+もう知っているのに。
+
+
+なぜでしょう？
+
+知っていても、
+体は変わらないからです。
+
+
+体が変わるのは、人前で、
+違う1回を経験した時だけ。
+
+震えるのは、あなたがダメだから
+ではありません。
+
+体がまだ、
+その1回を知らないだけなんです。
+
+あがってしまう自分を、
+否定しなくていいんです。
+
+その自分も受け入れたまま、
+自分らしく人前に立つ。
+
+あなたにも、
+変われる可能性があります。
+
+では、これまでの1回ずつは、
+どう変えていけるでしょう？
+
+これからは、
+目の前のチャンスを
+自分のものに。
+
+
+だから、取り戻すのも、1回ずつです。
+
+その最初の1回が、
+
+【セッションの日】
+
+です。
+
+
+1回で、全部が変わるわけではありません。
+
+その日は、
+自分で変えていく始まりの日です。
+
+当日、何をするのかは、
+ここでは書きません。
+
+その場で、あなた自身が
+気づくための60分です。
+
+ここまでに知識として
+理解したことが、
+当日は、あなた自身の体験と
+気づきに変わっていきます。
+
+会議の度に、足まで震えていた
+受講生のOさんにも、
+
+始める前に、私はこう伝えました。
+
+「やらなければ、このままです」
+
+Oさんは、あとでこう言っていました。
+
+「本当に、その通りで、
+　やり始めたからこそ
+
+　ちょっと変われた自分が
+　いるかなって思うので」
+
+
+人前を避けなければ、
+何を取り戻せるのか？
+
+
+それを取り戻すのは、誰かではなく、
+あなた自身です。
+
+ひとつだけ、お願いです。
+
+
+【変えてもらう】ではなく、
+
+【自分で変える】
+
+と決めて、来てください。
+
+
+5年後、みんなの前に立つあなたは、
+どんな顔をしていますか？
+
+あがる自分も受け入れて、
+自分らしく立っている顔か？
+
+「この人の話をもっと聞きたい」と
+思われている顔か？
+
+
+当日、あなたの中で何が動き始めるのか？
+
+その日を、ぜひ楽しみにしていてください。
+
+私も、お会いできるのを
+心から楽しみにしています。
+
+
+元NHK
+エグゼクティブアナウンサー
+ヨシより</pre></details>
+</article>
+<article class="card" id="c11">
+<header><span class="no">#11</span><span class="pri p0">高</span><span class="g">(e) 3通コースと総括</span></header>
+<h3>総括（A-9・B-8①・C-12）：同じ2つのメッセージを足す＋「先に延ばし続けたら」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+総括 本文（「震えるのは、あなたがダメだから〜」の下）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-9</span><span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">体がまだ、
+その1回を知らないだけなんです。
+
+では、その1回を先に延ばし続けたら、
+どうなるでしょう？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">体がまだ、
+その1回を知らないだけなんです。
+
+あがってしまう自分を、
+否定しなくていいんです。
+
+その自分も受け入れたまま、
+自分らしく人前に立つ。
+
+あなたにも、
+変われる可能性があります。
+
+では、これまでの1回ずつは、
+どう変えていけるでしょう？</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤A-9・B-15（B-8①）・C-23（C-12）の確認。「ダメだからではありません」はあるが、「あがる自分を受け入れる」「変われる可能性がある」はA-9・B-8①・C-12のどれにも明示がありません（B・Cは途中に「人前であがっても、いいんです」の回があるが総括にはない）。同じ3〜7行を足します。</p>
+<p class="mm"><b>補足</b>　「では、その1回を先に延ばし続けたら、どうなるでしょう？」は不安をあおる問いなので、同時に前向きな問いに置き換えています（#14）。この問いのすぐ下の「以前のお便りで〜年収」はそのまま続きます。</p>
+</article>
+<article class="card" id="c12">
+<header><span class="no">#12</span><span class="pri p0">高</span><span class="g">(f) 既存予約者への配信</span></header>
+<h3>すでに予約済みの人へ送る：LINE①の既存予約者向け版（新規・案）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+新しいLINE（招待状シナリオに1通足す）<br>
+適用先：新しく足すLINE（招待状シナリオのタブ）
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur none">（現行には無い。新しく足す）</pre>
+<p class="lb">修正後の文言 <span class="kd d">新規（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あなたへ、
+
+セッションのお申し込み、
+ありがとうございます。
+
+セッションの日までを、
+安心と楽しみに変える
+メール講座を
+ご用意しました。
+
+／
+無料・限定メール講座への
+特別な招待状
+＼
+
+セッションをご予約の
+方だけにお届けしています。
+
+数の多さより、
+当日まで少しずつ
+理解を深める講座です。
+
+お届けする通数は、
+セッションまでの日数で
+変わります。
+
+受け取りは、
+このメッセージを
+お届けした翌日の
+22時までです。
+
+元NHKアナ ヨシより
+
+下のボタンから、どうぞ👇</pre>
+</div>
+<p class="rs"><b>理由</b>　⑥「すでにお申し込みいただいている方にも、同じように価値を受け取っていただきたい。配信可能な日数が残っている方を対象に」。招待状・LINE①の「ご予約日の翌日22時まで」は、既存予約者にはすでに過ぎています。</p>
+<p class="mm"><b>補足</b>　対象は、送る日から数えてセッションまで4日以上ある人（LINE①と同じ線）。手動でラベルを付けて送る前提です（えりさん 11/26：日数の自動絞り込みは不可）。通知2行（案）：「ご予約のあなたへ、／特別なご招待です。」。LINE②③（今夜22時）は、送る日の翌日12時・20時に出せばそのまま使えます。</p>
+</article>
+<article class="card" id="c13">
+<header><span class="no">#13</span><span class="pri p0">高</span><span class="g">(f) 既存予約者への配信</span></header>
+<h3>すでに予約済みの人へ送る：招待状ページを複製して期限だけ差し替える（案）</h3>
+<div class="part">
+<p class="pl">①　複製ページ：冒頭</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">48時間限定の無料特別ご案内</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">お受け取りの翌日22時までの
+無料特別ご案内</pre>
+</div>
+<div class="part">
+<p class="pl">②　複製ページ：受け取り期限の欄</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">このご案内から48時間以内</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">このご案内をお受け取りの翌日22時まで</pre>
+</div>
+<div class="part">
+<p class="pl">③　複製ページ：P.S.</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">今回のご案内は48時間限定です。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">今回のご案内は、
+お受け取りの翌日22時までです。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑥同上。ページを1つにして文言を「受け取った日の翌日」にすると、ヨシさんが勧めた「ご予約日の翌日22時まで」（予約日基準）ではなくなります。そのため、新規予約者用ページはそのまま、既存予約者用は複製して差し替える案を推奨します。</p>
+<p class="mm"><b>補足</b>　複製しない場合の代案は、決めること D1 に書いています。</p>
+</article>
+<article class="card" id="c14">
+<header><span class="no">#14</span><span class="pri p0">高</span><span class="g">(h) 全体トーン</span></header>
+<h3>総括：「早く終わってほしいと願っている顔か？」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+総括 本文（最後の「5年後〜」の問い）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-9</span><span class="id">A短-3</span><span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">早く終わってほしいと願っている顔か？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あがる自分も受け入れて、
+自分らしく立っている顔か？</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン：不安をあおるより「自分にも変われる」「当日が楽しみ」を育てる。後半の「この人の話をもっと聞きたいと思われている顔か？」はそのまま残します。</p>
+<p class="mm"><b>補足</b>　A-9・A短-3・B-8①・C-12の4通。</p>
+</article>
+<article class="card" id="c15">
+<header><span class="no">#15</span><span class="pri p0">高</span><span class="g">(h) 全体トーン</span></header>
+<h3>「来年の今頃も、同じ場面の前で、同じように声を震わせているかもしれません」（A-1ほか4通）</h3>
+<div class="part">
+<p class="pl">①　A-1 本文（「4つです」の枠の下）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A-1</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">逆に、このまま、
+鍵がかかり続けたら。
+
+来年の今頃も、
+同じ場面の前で、同じように声を
+震わせているかもしれません。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">鍵の外し方を知ると、
+
+来年の今頃は、
+同じ場面の前でも、
+少し違う自分で
+いられるかもしれません。</pre>
+</div>
+<div class="part">
+<p class="pl">②　A短-1・B-1①・C-1① 本文（同じ位置。「このまま」の読点だけ違う）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A短-1</span><span class="id">B-1①</span><span class="id">C-1①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">逆に、このまま
+鍵がかかり続けたら。
+
+来年の今頃も、
+同じ場面の前で、同じように声を
+震わせているかもしれません。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">鍵の外し方を知ると、
+
+来年の今頃は、
+同じ場面の前でも、
+少し違う自分で
+いられるかもしれません。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン：不安や危機感をあおるより、「自分にも変われる可能性がある」。「鍵」の比喩は残し、方向だけ反転します（核の意味は変えない）。</p>
+<p class="mm"><b>補足</b>　直後の「今日見直すのは、割り箸1本で、筋肉の鍵を外す動画です。」に自然につながります。</p>
+</article>
+<article class="card" id="c16">
+<header><span class="no">#16</span><span class="pri p0">高</span><span class="g">(h) 全体トーン</span></header>
+<h3>「その判断が続くと、人は何を失っていくのか？」（A-2・A短-2・B-1②・C-1②）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+音声メール 本文（「今日は、動画の話を…」の前）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-2</span><span class="id">A短-2</span><span class="id">B-1②</span><span class="id">C-1②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">その判断が続くと、
+人は何を失っていくのか？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">その判断が変わると、
+人は何を取り戻せるのか？</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。ヨシさんの「これからは、目の前のチャンスを自分のものに」と同じ向きにします。次の回（A-3など）の「人前を避けなければ、何を取り戻せるのか？」ともつながります。</p>
+</article>
+<article class="card" id="c17">
+<header><span class="no">#17</span><span class="pri p0">高</span><span class="g">(h) 全体トーン</span></header>
+<h3>「避ける度に、もう失い続けている」（A-3・B-2①・C-2① 本文）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+動画メール 本文（「この1年で、見送ったものは〜」の下）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-3</span><span class="id">B-2①</span><span class="id">C-2①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">避ける度に、
+
+「もう失い続けている」
+
+のかもしれません。
+
+
+それが、この先5年、
+10年と続いたら。
+
+何を見送ることになるでしょう？
+
+
+反対に、
+避けずに引き受けられたら。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">避ける度に、
+
+「見送ってきたチャンスがある」
+
+のかもしれません。
+
+
+でも、それは、
+これから取り戻していけます。
+
+もし、
+避けずに引き受けられたら。</pre>
+</div>
+<p class="rs"><b>理由</b>　件名（#21）を「これからは、目の前のチャンスを自分のものに」にするため、本文も同じ向きに揃えます。「避けると機会が逃げる」という核は残しています。</p>
+<p class="mm"><b>補足</b>　「断った登壇が、次の仕事を連れてくるきっかけに変わります。」以降は変更なしでつながります。</p>
+</article>
+<article class="card" id="c18">
+<header><span class="no">#18</span><span class="pri p0">高</span><span class="g">(h) 全体トーン</span></header>
+<h3>C-8①：「実は、それ全部、逆だったかもしれません」「来年も、同じ深呼吸を…」</h3>
+<div class="part">
+<p class="pl">①　C-8① 本文（「4つのテーマ」の枠の下）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-8①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">これまで落ち着こうとしてきたやり方は
+実は、それ全部、
+逆だったかもしれません。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">これまで落ち着こうとしてきたやり方は
+実は、少し向きを
+変えられるかもしれません。</pre>
+</div>
+<div class="part">
+<p class="pl">②　C-8① 本文（「その本当の理由が、ここにあります。」の下）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-8①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">抑え込むやり方を続けるかぎり、
+来年も、同じ深呼吸を本番前にくり返します。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">抑え込む以外の
+向き合い方を知ると、
+本番前の深呼吸も、
+違うものに変わっていきます。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤「その対処、全部「逆」だったかもしれません」→「緊張との向き合い方を、少し変えてみませんか？」。件名（#22）を変えると、本文冒頭の同じ言い切りとずれるため、本文も揃えます。</p>
+<p class="mm"><b>補足</b>　「緊張は、消そうとするほど強くなる」という核は変えていません。</p>
+</article>
+<article class="card" id="c19">
+<header><span class="no">#19</span><span class="pri p0">高</span><span class="g">(h) 全体トーン</span></header>
+<h3>C-11②：「5年後も、同じ吐き気を抱えて過ごすのか？」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+C-11② 本文（「いまここ」の話のあと）<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-11②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">5年後も、同じ吐き気を抱えて過ごすのか？
+
+それとも、大事な発表の朝に、
+「よし、今日も伝えてこよう」と家を出るのか？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">大事な発表の朝に、
+「よし、今日も伝えてこよう」と
+家を出る。
+
+そんな5年後に向けて、
+少しずつ、始めていけます。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。二択（吐き気を抱えるか／家を出るか）の前半を落とし、後半の前向きな場面だけ残します。</p>
+</article>
+<article class="card" id="c20">
+<header><span class="no">#20</span><span class="pri p0">高</span><span class="g">(i) ヨシさんの言い回し</span></header>
+<h3>LINE②（通知2行）：「動画を見たのに、本番は変わらない？」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE②の通知2行<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">動画を見たのに、
+本番は変わらない？</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">動画での気づきを、
+本番での変化につなげるために</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤言い回し。現行LINE②の通知2行がこの文言そのものです（実在）。</p>
+<p class="mm"><b>補足</b>　2行目が14字ちょうどです。</p>
+</article>
+<article class="card" id="c21">
+<header><span class="no">#21</span><span class="pri p0">高</span><span class="g">(i) ヨシさんの言い回し</span></header>
+<h3>件名：「避けるたびに、もう失っていました」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+件名セル（A-3、B-2①、C-2①）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-3</span><span class="id">B-2①</span><span class="id">C-2①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">避けるたびに、もう失っていました</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">これからは、目の前のチャンスを自分のものに</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤言い回し。実在（件名3通）。本文側の「もう失い続けている」は別カード #17 で直します。</p>
+</article>
+<article class="card" id="c22">
+<header><span class="no">#22</span><span class="pri p0">高</span><span class="g">(i) ヨシさんの言い回し</span></header>
+<h3>件名：「その対処、全部「逆」だったかもしれません」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+件名セル（C-8①のみ）<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-8①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">その対処、全部「逆」だったかもしれません</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">緊張との向き合い方を、少し変えてみませんか？</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤言い回し。実在はC-8①の件名のみ（ヨシさんの引用の『逆』は現行では「逆」）。A・Bには同じ件名はありません。本文側は #18。</p>
+</article>
+<article class="card" id="c23">
+<header><span class="no">#23</span><span class="pri p0">高</span><span class="g">(j) 声の震えの断定</span></header>
+<h3>声の震え：「震えているのは、声を出すための筋肉です。」（A-1）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-1 本文（件名のすぐ下の段落）<br>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A-1</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">震えているのは、
+声を出すための筋肉です。</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">声の震えには、
+筋肉の緊張も深く関係しています。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤「震えるのは気持ちではなく筋肉」は少し断定的。「声の震えには、筋肉の緊張も深く関係しています」くらいが適切。</p>
+<p class="mm"><b>補足</b>　直前の「声が震えるのは、気持ちが弱いからではありません。」は肯定的なので残します。「震えるのは気持ちではなく筋肉」という文そのものは現行になく、同じ趣旨の文を直しています。</p>
+</article>
+<article class="card" id="c24">
+<header><span class="no">#24</span><span class="pri p0">高</span><span class="g">(j) 声の震えの断定</span></header>
+<h3>声の震え：「声を出すための【筋肉】です。」（A短-1・B-1①・C-1①）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A短-1・B-1①・C-1① 本文（件名のすぐ下の段落）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A短-1</span><span class="id">B-1①</span><span class="id">C-1①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">震えているのは、
+声を出すための【筋肉】です。</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">声の震えには、
+筋肉の緊張も深く関係しています。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤同上。A-1とは【】の有無だけ違います（そのため別カード）。</p>
+</article>
+<article class="card" id="c25">
+<header><span class="no">#25</span><span class="pri p0">高</span><span class="g">(j) 声の震えの断定</span></header>
+<h3>声の震え：総括の「【筋肉の鍵】だということも。」（A-9）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-9 本文（「心臓は、静かなままで〜」の下）<br>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A-9</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">声の震えが、気持ちではなく、
+【筋肉の鍵】だということも。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">声の震えには、
+筋肉の緊張も深く
+関係していることも。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「声の震えには、筋肉の緊張も深く関係して」</p>
+<p class="nt">ヨシさんの文の語尾だけ、前後の「〜ということも。」に合わせて変えています。</p>
+</div>
+<p class="rs"><b>理由</b>　⑤同上。「気持ちではなく」と言い切る形です（「震えるのは気持ちではなく筋肉」に最も近い現行文）。A短-3は #10 に含みます。</p>
+</article>
+<h3 class="gh">優先度：中</h3>
+<article class="card" id="c26">
+<header><span class="no">#26</span><span class="pri p1">中</span><span class="g">(b) 期限の統一</span></header>
+<h3>招待状ページ：P.S. の「初回配信日」の説明</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案 P.S.（「順次お届けします」の下）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">（初回配信日は、セッションの
+ご予約日によって異なります）</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">（初回配信日は、セッションの日までの
+日数によって異なります）</pre>
+</div>
+<p class="rs"><b>理由</b>　①本数と同じ考え方に揃えるため。初回がいつ届くかは、予約日そのものよりセッションまでの日数（A・B・Cの振り分け）で決まります。</p>
+<p class="mm"><b>補足</b>　ヨシさんの回答にない、整合のための小さな直しです（採否はしゅーさん判断）。</p>
+</article>
+<article class="card" id="c27">
+<header><span class="no">#27</span><span class="pri p1">中</span><span class="g">(b) 期限の統一</span></header>
+<h3>LINE②：期限「今夜22時まで」は実際と合っている（変更なし推奨）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE②本文の最後<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">無料で受け取れるのは
+今夜22時までです。</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">無料で受け取れるのは
+今夜22時までです。</pre>
+<p class="nt">変更なし（推奨）。招待状側の「ご予約日の翌日22時まで」に揃えたい場合の代案：「無料で受け取れるのは
+ご予約日の翌日22時までです。」</p>
+</div>
+<p class="rs"><b>理由</b>　②「実際の締切に合わせて統一」。LINE②は予約の翌日12時に届くので、「今夜22時」は実際の締切と一致します。ヨシさんの「今夜22時までです」とも同じ言い方です。</p>
+<p class="mm"><b>補足</b>　「ご予約日の翌日22時」に揃えると、昼12時に届くLINEで「昨日の予約の翌日」と読ませることになり、かえって分かりにくくなります。→ 決めること D4</p>
+</article>
+<article class="card" id="c28">
+<header><span class="no">#28</span><span class="pri p1">中</span><span class="g">(d) 肩書き・署名</span></header>
+<h3>LINE①②③：本文の最後に署名を1行足す（案）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE①②③ 本文の最後（ボタン案内の1行上）<br>
+タブ：招待状シナリオ<br>
+適用先 3：<span class="id">LINE①</span><span class="id">LINE②</span><span class="id">LINE③</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">下のボタンから、どうぞ👇</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">元NHKアナ ヨシより
+
+下のボタンから、どうぞ👇</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「ヨシより」</p>
+</div>
+<p class="rs"><b>理由</b>　④LINEは「元NHKアナ」。③手紙が届く温かさのため、宛名（あなたへ）と対になる署名を置きます。現行のLINE①②③には署名がありません。</p>
+<p class="mm"><b>補足</b>　LINE用の肩書きは「元NHKアナ」（ヨシさんの使い分け）。正式署名にするかは決めること D6。</p>
+</article>
+<article class="card" id="c29">
+<header><span class="no">#29</span><span class="pri p1">中</span><span class="g">(d) 肩書き・署名</span></header>
+<h3>メール本文：署名ブロック（総括の4通）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+総括の本文の最後（UTAGEのフッターの前）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-9</span><span class="id">A短-3</span><span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">私も、お会いできるのを
+心から楽しみにしています。</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">私も、お会いできるのを
+心から楽しみにしています。
+
+
+元NHK
+エグゼクティブアナウンサー
+ヨシより</pre>
+</div>
+<p class="rs"><b>理由</b>　④「正式な署名では、信頼感を重視して『元NHKエグゼクティブアナウンサー ヨシより』」。現行のメール本文には署名がありません。</p>
+<p class="mm"><b>補足</b>　署名の下の「3行空け」とUTAGEのフッターはそのまま残します（11/26 今村さん指摘の3行）。</p>
+</article>
+<article class="card" id="c30">
+<header><span class="no">#30</span><span class="pri p1">中</span><span class="g">(d) 肩書き・署名</span></header>
+<h3>メール本文：署名ブロック（動画・音声の46通）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+各通の本文の最後（罫線の枠の下）。この例は A-1。他の通は、URLはそのままで、同じ位置に署名を足す<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 49：<span class="id">A-1</span><span class="id">A短-1</span><span class="id">B-1①</span><span class="id">C-1①</span><span class="id">A-2</span><span class="id">A-3</span><span class="id">A-4</span><span class="id">A-5</span><span class="id">A-6</span><span class="id">A-7</span><span class="id">A-8</span><span class="id">A短-1</span><span class="id">A短-2</span><span class="id">B-1①</span><span class="id">B-1②</span><span class="id">B-2①</span><span class="id">B-2②</span><span class="id">B-3①</span><span class="id">B-3②</span><span class="id">B-4①</span><span class="id">B-4②</span><span class="id">B-5①</span><span class="id">B-5②</span><span class="id">B-6①</span><span class="id">B-6②</span><span class="id">B-7①</span><span class="id">B-7②</span><span class="id">C-1①</span><span class="id">C-1②</span><span class="id">C-2①</span><span class="id">C-2②</span><span class="id">C-3①</span><span class="id">C-3②</span><span class="id">C-4①</span><span class="id">C-4②</span><span class="id">C-5①</span><span class="id">C-5②</span><span class="id">C-6①</span><span class="id">C-6②</span><span class="id">C-7①</span><span class="id">C-7②</span><span class="id">C-8①</span><span class="id">C-8②</span><span class="id">C-9①</span><span class="id">C-9②</span><span class="id">C-10①</span><span class="id">C-10②</span><span class="id">C-11①</span><span class="id">C-11②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">━━━━━━━━━━━━
+▼動画を見る
+https://utage-system.com/video/QVK9FrlKpDHU
+━━━━━━━━━━━━</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">━━━━━━━━━━━━
+▼動画を見る
+https://utage-system.com/video/QVK9FrlKpDHU
+━━━━━━━━━━━━
+
+
+元NHK
+エグゼクティブアナウンサー
+ヨシより</pre>
+<p class="nt">他の通：自分の通のボタン枠はそのまま。ボタン下に追伸や一言がある通（B-7②・C-8②・C-9②）は、その下に署名を置く。</p>
+</div>
+<p class="rs"><b>理由</b>　④同上。メールの最後にヨシさんの署名がなく、差出人名も未確認のため、「ヨシさんから届いた手紙」と分かる手がかりが本文にありません。</p>
+<p class="mm"><b>補足</b>　全通に入れるか総括だけにするかは決めること D2。</p>
+</article>
+<article class="card" id="c31">
+<header><span class="no">#31</span><span class="pri p1">中</span><span class="g">(g) セッションとの重なり</span></header>
+<h3>総括：「セッション本番との重なり」を伝える3行</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+総括 本文（「当日、何をするのかは、ここでは書きません。」の下）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-9</span><span class="id">A短-3</span><span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">その場で、あなた自身が
+気づくための60分です。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">その場で、あなた自身が
+気づくための60分です。
+
+ここまでに知識として
+理解したことが、
+当日は、あなた自身の体験と
+気づきに変わっていきます。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑦「事前に知識として理解したことを、セッション本番では自分自身の体験や気づきに変えていく。そのような位置づけ」。現行の総括は「何をするかは書かない」「気づくための60分」までで、知識→体験の位置づけは書かれていません。</p>
+<p class="mm"><b>補足</b>　「60分」は、flow_spec には「90分」とあります。どちらが正しいか未確認です（決めること D9）。</p>
+</article>
+<article class="card" id="c32">
+<header><span class="no">#32</span><span class="pri p1">中</span><span class="g">(g) セッションとの重なり</span></header>
+<h3>A-8：セッションとの関係の一文</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-8 本文（「今日は、動画の話を音声でお届けします。」の前）<br>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A-8</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">セッションでは、
+あなたの場合を、一緒に見ていきます。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">セッションでは、
+あなたの場合を、一緒に見ていきます。
+
+ここまでに知識として
+理解したことが、
+当日は、あなた自身の気づきに
+変わっていきます。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑦同上。A-8は動画の最終回の音声で、セッションに触れている唯一の通です。</p>
+<p class="mm"><b>補足</b>　C-11①・C-11②は、すでに「セッション当日に向き合うための手がかりになります」「当日、いちばん変えたい人前の場面は？」と書かれており、ヨシさんの位置づけと合っています（変更なし）。</p>
+</article>
+<article class="card" id="c33">
+<header><span class="no">#33</span><span class="pri p1">中</span><span class="g">(g) セッションとの重なり</span></header>
+<h3>招待状ページ：「事前にあがり症への理解を深め」の位置づけ</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+招待状文案 本文（「そんな時に、少しでも楽な気持ちで〜」の下）<br>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">招待状文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">また、事前にあがり症への理解を深め、
+当日のセッションも
+より有意義な時間にしていただきたい。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">また、事前に
+知識として理解したことを、
+当日のセッションでは、
+あなた自身の体験や気づきに
+変えていただきたい。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑦「ある程度の重なりは、むしろ歓迎」「知識として理解 → 本番で体験・気づきに」。LINE③の「事前にあがり症について学び、〜より有意義な時間に」は近い趣旨のため変更なしにしています。</p>
+</article>
+<article class="card" id="c34">
+<header><span class="no">#34</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>年収の話：「このまま5年経ったら」「あなたの年収なら…いくらですか？」（A-4・B-2②・C-2②）</h3>
+<div class="part">
+<p class="pl">①　音声メール 本文（「それくらい、人は変わるんです。」の下）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-4</span><span class="id">B-2②</span><span class="id">C-2②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">このまま5年経ったら、
+渡してしまう機会は、
+いくつになりそうですか？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">これから5年で、
+引き受けられる機会は、
+いくつ増やせそうですか？</pre>
+</div>
+<div class="part">
+<p class="pl">②　音声メール 本文（年収の計算の最後）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-4</span><span class="id">B-2②</span><span class="id">C-2②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">あなたの年収なら、
+5年で、いくらですか？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">あなたの年収なら、
+5年で、いくらですか？
+
+これは、責めるための
+数字ではありません。
+変われば、そのまま
+取り戻す側に回ります。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。年収の数字は講座の核（お金の話）なので残し、「責めない」「取り戻す側」を足します。B-4①にある「これは責めるための数字ではありません。変われば、この数字はそのまま、取り戻す側に回ります。」と同じ考え方です。</p>
+</article>
+<article class="card" id="c35">
+<header><span class="no">#35</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>C-3②：「飲み込んだ一言は、来年も、再来年も、同じように飲み込まれていきます」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+C-3② 本文（「この1年で、そうして飲み込んだ一言は〜」の下）<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-3②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">飲み込んだ一言は、来年も、再来年も、
+同じように飲み込まれていきます。
+
+
+逆に、その一言をその場で言えたら。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">飲み込んでしまった一言も、
+これから言葉にしていけます。
+
+もし、その一言を
+その場で言えたら。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。</p>
+<p class="mm"><b>補足</b>　「逆に」を「もし」に変えています（前の文が前向きになるため）。</p>
+</article>
+<article class="card" id="c36">
+<header><span class="no">#36</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>C-8②：「いちばん高くついたのは、方法ではなく、それに使った年数だったのかもしれません」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+C-8② 本文（受け入れの話の終わり近く、「受け入れられるようになると」の前）<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-8②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">何年経っても、震えが止まらなかった。
+
+いちばん高くついたのは、方法ではなく、
+それに使った年数だったのかもしれません。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">何年も、震えと向き合ってきた。
+
+その時間があったからこそ、
+これから、向き合い方を
+変えていけます。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。「何年も無駄にした」と読める文を、これまでを認める文にします。</p>
+</article>
+<article class="card" id="c37">
+<header><span class="no">#37</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>B-7①・C-10①：「戻り方を知らないままだと、〜何年経っても避け続けることになります」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+動画メール 本文（Kさんの話のあと）<br>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-7①</span><span class="id">C-10①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">戻り方を知らないままだと、
+一度真っ白になった場面を、何年経っても
+避け続けることになります。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">戻り方を知ると、
+一度真っ白になった場面にも、
+少しずつ向き合えるように
+なります。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。</p>
+</article>
+<article class="card" id="c38">
+<header><span class="no">#38</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>B-4②・C-5②：「3年後も、同じ席で、誰かが手を挙げるのを待ったままかもしれません」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+音声メール 本文（「人生を、取り戻す話です」の下）<br>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-4②</span><span class="id">C-5②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">人前で話す経験が少ないままなら、
+3年後も、同じ席で、
+
+誰かが手を挙げるのを
+待ったままかもしれません。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">人前で話す経験を、
+少しずつ重ねていけたら。
+
+3年後は、同じ席で、
+自分から手を挙げている
+自分に会えるかもしれません。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。</p>
+</article>
+<article class="card" id="c39">
+<header><span class="no">#39</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>B-5②・C-6②：「ダメ出しの振り返りを続けるかぎり、〜カレンダーを見るのがつらくなります」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+音声メール 本文（Nさんの話のあと）<br>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-5②</span><span class="id">C-6②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">ダメ出しの振り返りを続けるかぎり、
+人前に立つ予定が入る度に、
+カレンダーを見るのがつらくなります。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">できたことから振り返ると、
+人前に立つ予定が入る度に、
+カレンダーを見る気持ちも
+少しずつ軽くなります。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。Nさんの言葉（「ずっと自分にダメ出しをするっていうのは〜」）は受講生本人の言葉なので変えません。</p>
+</article>
+<article class="card" id="c40">
+<header><span class="no">#40</span><span class="pri p1">中</span><span class="g">(h) 全体トーン</span></header>
+<h3>「③その緊張対策が、本当は逆効果な理由」（4つのテーマの一覧・A-8・B-5①ほか）</h3>
+<div class="part">
+<p class="pl">①　A-1・A-8・B-5①・C-1①・C-8① の「4つのテーマ」の枠</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 5：<span class="id">A-1</span><span class="id">A-8</span><span class="id">B-5①</span><span class="id">C-1①</span><span class="id">C-8①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">③その緊張対策が、
+　本当は逆効果な理由</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">③緊張との向き合い方を、
+　少し変えてみる理由</pre>
+</div>
+<div class="part">
+<p class="pl">②　B-1① の「4つのテーマ」（枠なしの一覧）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座B<br>
+適用先 1：<span class="id">B-1①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">③その緊張対策が、本当は逆効果な理由</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">③緊張との向き合い方を、
+少し変えてみる理由</pre>
+</div>
+<div class="part">
+<p class="pl">③　A-8 本文</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A-8</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">よかれと思った対策ほど、
+逆効果になるんです。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">よかれと思った対策ほど、
+かえって緊張を強めることが
+あるんです。</pre>
+</div>
+<div class="part">
+<p class="pl">④　B-5① 本文</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座B<br>
+適用先 1：<span class="id">B-5①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">その振り返りの順番が、
+実は逆だったんです。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">その振り返りの順番を、
+少し変えてみませんか？</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤「その対処、全部『逆』だったかもしれません」の考え方を、テーマ名にも揃えます（「逆効果」の言い方は現行に5通以上ある）。「緊張を抑え込むほど強まる」という講座の核は変えていません。</p>
+<p class="mm"><b>補足</b>　このテーマ名は、後の回（B-5①、C-8① など）が「最初のお便りでご紹介した〜」と再掲しているため、必ず全通で同じ言い方に揃えます。</p>
+</article>
+<article class="card" id="c41">
+<header><span class="no">#41</span><span class="pri p1">中</span><span class="g">(i) ヨシさんの言い回し</span></header>
+<h3>「本気で向き合う人ほど変わる」：現行には無い。いちばん近い1か所に反映</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-8 本文（「ただ、力の向きは、1回では変わりません。」の下）<br>
+タブ：メール講座A<br>
+適用先 1：<span class="id">A-8</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">自分で向き合った人から、
+変わり始めます。</pre>
+<p class="lb">修正後の文言 <span class="kd y">ヨシさんの文言（そのまま）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">自分と向き合うことから、
+変化は始まります。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤言い回し。「本気で向き合う人ほど変わる」という文は mails_all.md にも invite_all.md にもありません（設計メモ段階の表現）。近い意味の現行文は、このA-8の2行と、A-1・A短-1・B-1①・C-1①の「自分の場面に重ねて見る人ほど、変わっていきます。」です。</p>
+<p class="mm"><b>補足</b>　「自分の場面に重ねて見る人ほど、変わっていきます。」は前向きで、ヨシさん案とも矛盾しないため変更なしにしています。なお B-7①・C-10① の「その場面に、本気で向き合っているから。」は実況の場面の話で、別の意味なので触りません。</p>
+</article>
+<article class="card" id="c42">
+<header><span class="no">#42</span><span class="pri p1">中</span><span class="g">(j) 声の震えの断定</span></header>
+<h3>声の震え：総括「筋肉に緊張が生じるからだということも。」（B-8①・C-12）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+B-8①・C-12 本文（「心臓は、静かなままで〜」の下）<br>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">声が震えるのは、
+筋肉に緊張が生じるからだということも。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">声の震えには、
+筋肉の緊張も深く
+関係していることも。</pre>
+<p class="ys">含まれるヨシさんの文言（そのまま）：「声の震えには、筋肉の緊張も深く関係して」</p>
+<p class="nt">ヨシさんの文の語尾だけ、前後の「〜ということも。」に合わせて変えています。</p>
+</div>
+<p class="rs"><b>理由</b>　⑤同上。現行は断定ではなく、すでにヨシさん案に近い言い方です。他の通と言い回しを揃えるための任意の直しです。</p>
+<p class="mm"><b>補足</b>　直さなくても意味は同じです（中優先）。</p>
+</article>
+<h3 class="gh">優先度：低（変更なしの判断・任意の案を含む）</h3>
+<article class="card" id="c43">
+<header><span class="no">#43</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>B-7②・C-10②：件名と本文「順番が逆です／逆なんです」</h3>
+<div class="part">
+<p class="pl">①　件名セル（B-7②・C-10②）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-7②</span><span class="id">C-10②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">「自信がついたら話せる」は、順番が逆です</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">「自信がついたら話せる」の順番を、少し変えてみませんか？</pre>
+</div>
+<div class="part">
+<p class="pl">②　本文（B-7②・C-10②）</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-7②</span><span class="id">C-10②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">でも、順番が逆なんです。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">でも、順番を変えてみましょう。</pre>
+</div>
+<p class="rs"><b>理由</b>　「逆」型の言い切りを、ヨシさんの「少し変えてみませんか？」型に寄せます（任意）。</p>
+</article>
+<article class="card" id="c44">
+<header><span class="no">#44</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>LINE①：通知と冒頭の「ただ待つのはもったいない」</h3>
+<div class="part">
+<p class="pl">①　LINE①の通知2行</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">セッションの日まで、
+ただ待ちますか？</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">セッションの日まで、
+一緒に準備しませんか？</pre>
+</div>
+<div class="part">
+<p class="pl">②　LINE①本文の冒頭</p>
+<dl class="tgt"><dt>対象</dt><dd>
+タブ：招待状シナリオ<br>
+適用先 1：<span class="id">LINE①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">セッションの日まで、
+ただ待つのはもったいない。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">セッションの日まで、
+少しずつ準備しませんか？</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン：「もったいない」「ただ待ちますか？」は、すでに申し込んだ人には、軽く責められるように聞こえることがあります。</p>
+</article>
+<article class="card" id="c45">
+<header><span class="no">#45</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>LINE④・登録完了ページ：「🚨メールが届かない時は、」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+LINE④本文・登録完了ページ文案<br>
+タブ：招待状シナリオ<br>
+適用先 2：<span class="id">LINE④</span><span class="id">登録完了ページ文案</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">🚨メールが届かない時は、
+迷惑メールフォルダを
+ご確認ください。</pre>
+<p class="lb">修正後の文言 <span class="kd d">（案）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">※メールが届かない時は、
+迷惑メールフォルダを
+ご確認ください。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン：警報の絵文字は、登録完了の気持ちの場面に合いません。</p>
+</article>
+<article class="card" id="c46">
+<header><span class="no">#46</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>ヨシさん本人・受講生の言葉：Oさん「やらなければ、このままです」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+総括の4通<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-9</span><span class="id">A短-3</span><span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">「やらなければ、このままです」</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">「やらなければ、このままです」</pre>
+</div>
+<p class="rs"><b>理由</b>　「ヨシさんが本人の体験として話している部分（Oさんの言葉など）は変えない」。強い言葉に見えますが、Oさんが「その通りで」と受け止めた実際のやり取りなので触りません。</p>
+</article>
+<article class="card" id="c47">
+<header><span class="no">#47</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>ヨシさん本人の体験：「このまま終わっちゃうのかな」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-6・B-3②・C-4②<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-6</span><span class="id">B-3②</span><span class="id">C-4②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">「このまま終わっちゃうのかな」</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">「このまま終わっちゃうのかな」</pre>
+</div>
+<p class="rs"><b>理由</b>　ヨシさん自身が新人時代に思っていた言葉なので変えません。</p>
+</article>
+<article class="card" id="c48">
+<header><span class="no">#48</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>「震えるのは、あなたがダメだから ではありません。」は残す</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+総括の4通<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-9</span><span class="id">A短-3</span><span class="id">B-8①</span><span class="id">C-12（総括）</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">震えるのは、あなたがダメだから
+ではありません。</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">震えるのは、あなたがダメだから
+ではありません。</pre>
+</div>
+<p class="rs"><b>理由</b>　「ダメ」という語はありますが否定の形で、あがる自分を責めない文なので残します。</p>
+</article>
+<article class="card" id="c49">
+<header><span class="no">#49</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>「行けば、治してもらえるのかな」（C-11①）：変更なし</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+C-11①<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-11①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">「行けば、治してもらえるのかな」</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">「行けば、治してもらえるのかな」</pre>
+</div>
+<p class="rs"><b>理由</b>　writing_rules に「『行けば治る』に『自然なことです』と同意せず、なぜ変わらないかを1つ言う」とあり、この段落はその決まりに沿っています。口調を和らげる必要が出たら、同意ではなく言い方だけで調整します。</p>
+</article>
+<article class="card" id="c50">
+<header><span class="no">#50</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>C-11②：「気づけば、夜中の2時。それから、3時半。」の描写</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+C-11②<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-11②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">気づけば、夜中の2時。
+それから、3時半。</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">気づけば、夜中の2時。
+それから、3時半。</pre>
+</div>
+<p class="rs"><b>理由</b>　前夜の苦しさを言い当てる共感の場面で、すぐ後に「体が壊れているわけではありません」と続くため残します。未来の不安をあおる文（#19）だけ直します。</p>
+</article>
+<article class="card" id="c51">
+<header><span class="no">#51</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>A-7・B-6①・C-7①：「震えは、【才能の裏返し】なんですよね。」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-7・B-6①・C-7① 本文<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 3：<span class="id">A-7</span><span class="id">B-6①</span><span class="id">C-7①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">震えは、
+
+【才能の裏返し】
+
+なんですよね。</pre>
+<p class="lb">修正後の文言 <span class="kd o">任意の案</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">震えは、
+
+【才能の裏返し】
+
+でもあるんですよね。</pre>
+</div>
+<p class="rs"><b>理由</b>　ヨシさんは「震え＝筋肉」のみ断定的と指摘。こちらは同じ種類の言い切りなので、任意で「でもある」に和らげられます（講座の核なので、無理に変えなくても可）。</p>
+</article>
+<article class="card" id="c52">
+<header><span class="no">#52</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>A-2ほか：「上司に「震えてたね」と言われた会社員。」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-2・A短-2・B-1②・C-1② 本文<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-2</span><span class="id">A短-2</span><span class="id">B-1②</span><span class="id">C-1②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">上司に「震えてたね」と
+言われた会社員。</pre>
+<p class="lb">修正後の文言 <span class="kd o">任意の案</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">人前で緊張しやすい
+会社員。</pre>
+</div>
+<p class="rs"><b>理由</b>　writing_rules のNG語（上司）に当たり、言われた場面が痛い描写でもあるため。任意の直しです。</p>
+</article>
+<article class="card" id="c53">
+<header><span class="no">#53</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>B-4①・C-5①：「気づかないうちに、払い続けている金額です。」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+B-4①・C-5① 本文<br>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-4①</span><span class="id">C-5①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">気づかないうちに、払い続けている金額です。</pre>
+<p class="lb">修正後の文言 <span class="kd o">任意の案</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">気づかないうちに、
+積み重なっている金額です。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。直後に「責めるための数字ではありません」とあるので、必須ではありません。</p>
+</article>
+<article class="card" id="c54">
+<header><span class="no">#54</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>B-4②・C-5②：「次の怖さを増やしてしまうことがあります」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+B-4②・C-5② 本文<br>
+タブ：メール講座B／メール講座C<br>
+適用先 2：<span class="id">B-4②</span><span class="id">C-5②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">ただ、せっかく人前で話せた1回も、
+終わったあとの振り返り方しだいで、
+次の怖さを増やしてしまうことがあります。</pre>
+<p class="lb">修正後の文言 <span class="kd o">任意の案</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">ただ、せっかく人前で話せた1回も、
+終わったあとの振り返り方しだいで、
+次の自信につなげていけます。</pre>
+</div>
+<p class="rs"><b>理由</b>　全体トーン。次の回（朝礼のあとの振り返り）の予告としては、どちらの言い方でも成り立ちます。</p>
+</article>
+<article class="card" id="c55">
+<header><span class="no">#55</span><span class="pri p2">低</span><span class="g">(h) 全体トーン</span></header>
+<h3>C-7②：「実は、それが逆でした。」</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+C-7② 本文<br>
+タブ：メール講座C<br>
+適用先 1：<span class="id">C-7②</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">実は、それが逆でした。</pre>
+<p class="lb">修正後の文言 <span class="kd o">任意の案</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">実は、そこで少し
+向きを変えると楽になります。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤「逆」型の言い切りを避ける（任意）。</p>
+</article>
+<article class="card" id="c56">
+<header><span class="no">#56</span><span class="pri p2">低</span><span class="g">(j) 声の震えの断定</span></header>
+<h3>「声が震えるのは、気持ちが弱いからではありません。」は残す（判断）</h3>
+<div class="part">
+<dl class="tgt"><dt>対象</dt><dd>
+A-1・A短-1・B-1①・C-1①（と各件名）<br>
+タブ：メール講座A／メール講座B／メール講座C<br>
+適用先 4：<span class="id">A-1</span><span class="id">A短-1</span><span class="id">B-1①</span><span class="id">C-1①</span>
+</dd></dl>
+<p class="lb">現状の文言</p>
+<pre class="cur">声が震えるのは、
+気持ちが弱いからではありません。</pre>
+<p class="lb">修正後の文言 <span class="kd k">変更なし（判断）</span> <button class="cp" type="button">コピー</button></p>
+<pre class="aft">声が震えるのは、
+気持ちが弱いからではありません。</pre>
+</div>
+<p class="rs"><b>理由</b>　⑤「震えるのは気持ちではなく筋肉」の「気持ちではなく」は断定ですが、この文は「弱くない」と肯定しており、あがる自分を否定しないヨシさんの世界観に合うので残す判断です。</p>
+<p class="mm"><b>補足</b>　件名にも同じ文があります（A-1・A短-1・B-1①・C-1①）。</p>
+</article>
+</section>
+<section id="s3"><h2>3　設定チェックリスト（ヨシさんの確認5点）</h2>
+<p class="note">UTAGE管理画面は見ていません。資料（シート・SOURCES.md・flow_spec）から言える範囲だけの判定です。○にできるものは、管理画面を確認するまでありません。</p>
+<table class="sum"><thead><tr><th>点</th><th>判定</th></tr></thead><tbody><tr><td>1　配信時刻はすべて日本時間</td><td><span class="bt">△</span></td></tr><tr><td>2　当日朝の総括メールはセッション開始前に届く</td><td><span class="bt">△</span></td></tr><tr><td>3　登録時刻によって初回配信時刻を過ぎた場合の対応</td><td><span class="bx">×</span></td></tr><tr><td>4　招待対象の予約時点の日数と、登録時点のコース振り分けの矛盾</td><td><span class="bx">×</span></td></tr><tr><td>5　メールの差出人名がヨシさんから届いたと分かる表記</td><td><span class="bt">△</span></td></tr></tbody></table>
+<article class="chk"><h3>1　配信時刻はすべて日本時間　<span class="bt">△</span></h3><p class="rs"><b>根拠</b>　資料上は時刻が書かれている（A：夜20時／朝8時、B・C：朝8時、LINE：予約＋1時間・翌日12時・翌日20時、締切22時）。ただし「日本時間」という指定の記載はありません。SOURCES.mdの作成メモはタイ時間（Asia/Bangkok）で書かれており、UTAGEアカウントのタイムゾーンを書いた資料は無く、UTAGE管理画面は見ていません。</p><p class="lb">確認手順</p><ol><li>UTAGE管理画面で、アカウントの時刻設定（タイムゾーン）を確認する（メニュー名は未確認。見当たらなければえりさんに）。</li><li>各配信ステップの「配信時刻」の表示が日本時間か確認する。</li><li>自分宛にテスト配信し、指定時刻（例 8:00）に日本時間で届くか見る。</li><li>日付をまたぐ時刻（23:30と0:30の予約）で、「予約日」の数え方が日本時間になっているか確認する。</li></ol>
+</article>
+<article class="chk"><h3>2　当日朝の総括メールはセッション開始前に届く　<span class="bt">△</span></h3><p class="rs"><b>根拠</b>　総括は4コースとも「セッション当日 朝8時」です（A-9・A短-3・B-8①・C-12）。資料にはセッション枠の開始時刻の一覧が無く、既存LINEに「当日9時：Zoomの入り方」があることから9時台以降の開始は読み取れますが、8時より前の枠があるかは確認できません。</p><p class="lb">確認手順</p><ol><li>セッション枠の最早開始時刻を今村さん／えりさんに確認する（8時より前、特に7時台がないか）。</li><li>早い枠がある場合は、総括を「開始の○時間前」など相対指定にできるか、UTAGEの配信タイミング設定を見る。</li><li>当日9時の既存LINE（Zoomの入り方）との順番（8時のメール→9時のLINE）を確認する。</li></ol>
+</article>
+<article class="chk"><h3>3　登録時刻によって初回配信時刻を過ぎた場合の対応　<span class="bx">×</span></h3><p class="rs"><b>根拠</b>　資料に規定がありません。Aは「5日前の夜20時までに登録した人は9通」と書かれているだけで、20時を過ぎた人の扱いは未定義です。flow_spec_1123.txtにも「過ぎた時刻の配信を飛ばす設定」は「まだ確かめていないこと」とあります。B・Cは初回が翌朝8時になるため、登録した日のうちは問題が出ません（下の表）。</p><p class="lb">確認手順</p><ol><li>UTAGEのシナリオ設定に、登録時点で過ぎている時刻の配信を「飛ばす／すぐ送る／翌日にずらす」のどれにするかの設定があるか、えりさんに確認する（設定名は未確認）。</li><li>境界の時刻（例：5日前の19:59と20:01）に自分で登録して、最初の1通がいつ届くかテストする。</li><li>A-1だけは「登録後すぐ送る」にする案を推奨（決めること D7）。</li></ol>
+<p class="lb">境界の例（表は横にスクロールできます）</p><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class=""><thead><tr><th>登録のタイミング（例）</th><th>待ち日数・コース</th><th>最初の1通</th><th>起こりうる問題</th></tr></thead><tbody><tr><td>Aの5日前、19:50に登録</td><td>5日待ち（9通）</td><td>A-1（20:00）が10分後に届く</td><td>問題は小さい（登録完了LINE④とほぼ同時）</td></tr><tr><td>Aの5日前、20:10に登録</td><td>暦日では5日待ち。ただし「5日前の夜20時までに登録した人」の条件は外れる</td><td>A-1（20:00）は過ぎている。A-2（翌朝8:00）は「前回ご紹介した、割り箸で〜試してみましたか？」で始まる</td><td>資料に規定なし。A-1が飛ぶとA-2が前提を欠く</td></tr><tr><td>4日前の7:00に登録</td><td>4日待ち（短い3通）</td><td>A短-1は2日前の20:00</td><td>問題なし</td></tr><tr><td>2日前の10:00に登録</td><td>2日待ち（送らない）</td><td>登録完了LINE④で「メール講座をお届けします」と出るが、講座は届かない</td><td>完了の文面と実際が合わない</td></tr><tr><td>B：15日前の23:30に登録</td><td>15日待ち（B）</td><td>B-1①は14日前の8:00＝翌朝</td><td>問題なし</td></tr><tr><td>C：23日前の23:30に登録</td><td>23日待ち（C）</td><td>C-1①は22日前の8:00＝翌朝</td><td>問題なし</td></tr><tr><td>ラベルが「15日」の人が、翌日の10:00に登録</td><td>ラベル（手動）基準ならB。実際の待ちは14日</td><td>B-1①（14日前の8:00）は、登録時点でもう過ぎている</td><td>ラベル基準か登録日基準かで結果が変わる（D8）</td></tr></tbody></table></div>
+</article>
+<article class="chk"><h3>4　招待対象の予約時点の日数と、登録時点のコース振り分けの矛盾　<span class="bx">×</span></h3><p class="rs"><b>根拠</b>　LINE①は「予約した日からセッションまで4日以上」（予約時点）。コースは「登録した日からセッションまで」（登録時点）で振り分けます。登録は予約の翌日22時まで可能なため、残り日数が最大1日減ります。4日の人は短い3通に収まりますが、5日・6日の人は、A-1（20時）を取り逃がす・9通が3通になる、といった境目の矛盾が出ます。実装は手動ラベル（えりさん 11/26）で、ラベルを付けた日と登録日がずれると、さらにずれます。</p><p class="lb">確認手順</p><ol><li>予約日・登録日を「暦日（日本時間）」で数えるか、時刻で数えるかを決める（D8）。</li><li>手動ラベル（セッションまで●日）の基準日が、ラベルを付けた日か登録日かを、えりさんに確認する。</li><li>招待状ページを「ご予約日の翌日22時」で閉じられるか（公開終了・ボタン無効）を確認する。閉じられないと、0〜2日待ちで講座が届かない人が出る（D10）。</li></ol>
+<p class="lb">日付の例（セッション12/20。表は横にスクロールできます）</p><div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class=""><thead><tr><th>予約（セッション12/20）</th><th>LINE①の対象か</th><th>登録</th><th>登録時点の残り</th><th>コース</th><th>起きること</th></tr></thead><tbody><tr><td>12/16 10:00（残り4日）</td><td>対象（4日以上）</td><td>12/16 11:00</td><td>4日</td><td>短い3通</td><td>問題なし</td></tr><tr><td>12/16 10:00（残り4日）</td><td>対象</td><td>12/17 21:30（締切の22:00前）</td><td>3日</td><td>短い3通</td><td>A短-1は12/18 20:00。問題なし</td></tr><tr><td>12/16 10:00（残り4日）</td><td>対象</td><td>12/18 に、LINEの履歴やページから登録（締切後）</td><td>2日</td><td>送らない</td><td>招待を受けたのに、完了LINEだけ届いて講座は届かない。ページを22時で閉じていれば防げる</td></tr><tr><td>12/15 19:30（残り5日）</td><td>対象（LINE①は20:30に届く）</td><td>12/15 20:35</td><td>5日（暦日）</td><td>9通のはずが、A-1（20:00）は過ぎている</td><td>予約が19時以降の「ちょうど5日」の人は、A-1を必ず取り逃がす</td></tr><tr><td>12/14 10:00（残り6日）</td><td>対象</td><td>12/15 21:00（締切前）</td><td>5日</td><td>9通のはずが、A-1（12/15 20:00）は過ぎている</td><td>締切22:00がA-1の20:00より遅いため、6日以上の人でも翌日の20〜22時に登録すると取り逃がす</td></tr><tr><td>12/15 10:00（残り5日）</td><td>対象</td><td>12/16 10:00</td><td>4日</td><td>短い3通</td><td>同じ「5日」でも、登録が1日遅いと9通→3通。「3〜23通」の範囲内だが、本人は気づかない</td></tr><tr><td>12/16 23:40（残り4日）</td><td>対象（LINE①は12/17 0:40）</td><td>—</td><td>—</td><td>—</td><td>LINE①の「明日の22時」は12/18に読める。実際の締切は予約日の翌日＝12/17 22:00（#06で直す）</td></tr><tr><td>12/20 8:00のセッションを12/16 23:50に予約</td><td>暦日では4日、時刻で数えると3日と8時間</td><td>—</td><td>—</td><td>—</td><td>日数を暦日で数えるか時刻で数えるか、資料に定義なし</td></tr></tbody></table></div>
+</article>
+<article class="chk"><h3>5　メールの差出人名がヨシさんから届いたと分かる表記　<span class="bt">△</span></h3><p class="rs"><b>根拠</b>　SOURCES.mdに「メールの差出人名／Fromアドレスは未確認（テスト配信はされたが、実物メールは見ていない）」とあります。シートに差出人の欄はなく、メール本文の最後にも署名がありません（現行）。</p><p class="lb">確認手順</p><ol><li>UTAGE管理画面のメール配信設定で、送信者名・送信元アドレス・返信先を確認する（項目名は未確認）。</li><li>11/26にえりさんがテスト配信したC-1①を、受信箱で開き、差出人の表示（スマホの一覧に出る名前）を見る。</li><li>推奨案：差出人名は「元NHKアナ ヨシ」。スマホの一覧では短い名前しか見えず、LINE・ページ名の方針（元NHKアナ）に合います。本文の最後の署名（#29・#30：元NHKエグゼクティブアナウンサー ヨシより）で、正式な信頼感を足す二段構えです。</li></ol>
+</article>
+</section>
+<section id="s4"><h2>4　配信一覧つき チェックマップ</h2><p>全56行。横にスクロールできます。「任意の案」と「確認のみ」は修正に数えていません。</p>
+<div class="sc" tabindex="0" role="region" aria-label="横にスクロールできる表"><table class="map"><thead><tr><th>ID</th><th>配信</th><th>修正</th><th>修正カード</th><th>任意の案</th><th>確認のみ（変更なし）</th></tr></thead><tbody><tr><td>A-1</td><td>セッションの5日前 夜20時</td><td><span class="mk y">修正あり</span></td><td>#41　#31　#35　#30</td><td>—</td><td>#55</td></tr><tr><td>A-2</td><td>セッションの4日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#23　#35</td><td>#51</td><td>—</td></tr><tr><td>A-3</td><td>セッションの4日前 夜20時</td><td><span class="mk y">修正あり</span></td><td>#24　#11　#35</td><td>—</td><td>—</td></tr><tr><td>A-4</td><td>セッションの3日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#37</td><td>—</td><td>—</td></tr><tr><td>A-5</td><td>セッションの3日前 夜20時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>A-6</td><td>セッションの2日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>#46</td></tr><tr><td>A-7</td><td>セッションの2日前 夜20時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>#50</td><td>—</td></tr><tr><td>A-8</td><td>セッションの1日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#36　#30　#12</td><td>—</td><td>—</td></tr><tr><td>A-9</td><td>セッション当日 朝8時</td><td><span class="mk y">修正あり</span></td><td>#09　#22　#33　#34　#18</td><td>—</td><td>#56　#47</td></tr><tr><td>A短-1</td><td>セッションの2日前 夜20時</td><td><span class="mk y">修正あり</span></td><td>#41　#32　#35</td><td>—</td><td>#55</td></tr><tr><td>A短-2</td><td>セッションの1日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#23　#35</td><td>#51</td><td>—</td></tr><tr><td>A短-3</td><td>セッション当日 朝8時</td><td><span class="mk y">修正あり</span></td><td>#08　#22　#34　#18</td><td>—</td><td>#56　#47</td></tr><tr><td>B-1①</td><td>セッションの14日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#41　#32　#35　#30</td><td>—</td><td>#55</td></tr><tr><td>B-1②</td><td>セッションの13日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#23　#35</td><td>#51</td><td>—</td></tr><tr><td>B-2①</td><td>セッションの12日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#24　#11　#35</td><td>—</td><td>—</td></tr><tr><td>B-2②</td><td>セッションの11日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#35　#37</td><td>—</td><td>—</td></tr><tr><td>B-3①</td><td>セッションの10日前の朝8:00</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>B-3②</td><td>セッションの9日前の朝8:00</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>#46</td></tr><tr><td>B-4①</td><td>セッションの8日前の朝8:00</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>#52</td><td>—</td></tr><tr><td>B-4②</td><td>セッションの7日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#35　#28</td><td>#53</td><td>—</td></tr><tr><td>B-5①</td><td>セッションの6日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#35　#30</td><td>—</td><td>—</td></tr><tr><td>B-5②</td><td>セッションの5日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#35　#29</td><td>—</td><td>—</td></tr><tr><td>B-6①</td><td>セッションの4日前の朝8:00</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>#50</td><td>—</td></tr><tr><td>B-6②</td><td>セッションの3日前の朝8:00</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>B-7①</td><td>セッションの2日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#35　#40</td><td>—</td><td>—</td></tr><tr><td>B-7②</td><td>セッションの1日前の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#35　#43</td><td>—</td><td>—</td></tr><tr><td>B-8①</td><td>セッション当日の朝8:00</td><td><span class="mk y">修正あり</span></td><td>#09　#22　#34　#18　#13</td><td>—</td><td>#56　#47</td></tr><tr><td>C-1①</td><td>セッションの22日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#41　#32　#35　#30</td><td>—</td><td>#55</td></tr><tr><td>C-1②</td><td>セッションの21日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#23　#35</td><td>#51</td><td>—</td></tr><tr><td>C-2①</td><td>セッションの20日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#24　#11　#35</td><td>—</td><td>—</td></tr><tr><td>C-2②</td><td>セッションの19日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#37</td><td>—</td><td>—</td></tr><tr><td>C-3①</td><td>セッションの18日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>C-3②</td><td>セッションの17日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#38</td><td>—</td><td>—</td></tr><tr><td>C-4①</td><td>セッションの16日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>C-4②</td><td>セッションの15日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>#46</td></tr><tr><td>C-5①</td><td>セッションの14日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>#52</td><td>—</td></tr><tr><td>C-5②</td><td>セッションの13日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#28</td><td>#53</td><td>—</td></tr><tr><td>C-6①</td><td>セッションの12日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>C-6②</td><td>セッションの11日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#29</td><td>—</td><td>—</td></tr><tr><td>C-7①</td><td>セッションの10日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>#50</td><td>—</td></tr><tr><td>C-7②</td><td>セッションの9日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>#54</td><td>—</td></tr><tr><td>C-8①</td><td>セッションの8日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#25　#14　#35　#30</td><td>—</td><td>—</td></tr><tr><td>C-8②</td><td>セッションの7日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#39</td><td>—</td><td>—</td></tr><tr><td>C-9①</td><td>セッションの6日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>C-9②</td><td>セッションの5日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>—</td></tr><tr><td>C-10①</td><td>セッションの4日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#40</td><td>—</td><td>—</td></tr><tr><td>C-10②</td><td>セッションの3日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#35　#43</td><td>—</td><td>—</td></tr><tr><td>C-11①</td><td>セッションの2日前 朝8時</td><td><span class="mk y">署名のみ</span></td><td>#35</td><td>—</td><td>#48</td></tr><tr><td>C-11②</td><td>セッションの1日前 朝8時</td><td><span class="mk y">修正あり</span></td><td>#42　#35</td><td>—</td><td>#49</td></tr><tr><td>C-12（総括）</td><td>セッション当日 朝8時</td><td><span class="mk y">修正あり</span></td><td>#09　#22　#34　#18　#13</td><td>—</td><td>#56　#47</td></tr><tr><td>LINE①</td><td>日程予約＋1時間後</td><td><span class="mk y">修正あり</span></td><td>#26　#07　#17　#44</td><td>—</td><td>—</td></tr><tr><td>LINE②</td><td>日程予約の翌日 12時</td><td><span class="mk y">修正あり</span></td><td>#10　#17</td><td>—</td><td>#16</td></tr><tr><td>LINE③</td><td>日程予約の翌日 20時</td><td><span class="mk y">修正あり</span></td><td>#06　#27　#17</td><td>—</td><td>—</td></tr><tr><td>LINE④</td><td>招待状のボタンを押して、登録した直後</td><td><span class="mk y">修正あり</span></td><td>#45</td><td>—</td><td>—</td></tr><tr><td>招待状文案</td><td>—</td><td><span class="mk y">修正あり</span></td><td>#01　#02　#03　#04　#05　#21　#15　#19</td><td>—</td><td>—</td></tr><tr><td>登録完了ページ文案</td><td>—</td><td><span class="mk y">修正あり</span></td><td>#45</td><td>—</td><td>—</td></tr></tbody></table></div>
+</section>
+<section id="s5"><h2>5　しゅーさんと決めること</h2><p>推奨に印を付けています。</p>
+<article class="dec"><h3><span class="id">D1</span> 既存予約者の期限の扱い</h3><ul><li class="rec"><b>A</b>　既存用LINE①（#12）＋招待状ページを複製して期限を「お受け取りの翌日22時」に（#13）　<span class="star">推奨</span></li><li class=""><b>B</b>　ページは1つのまま、全員「お受け取りの翌日22時まで」に変える（ヨシさんの「ご予約日」基準からは外れる）</li><li class=""><b>C</b>　既存予約者には期限を付けない</li></ul></article>
+<article class="dec"><h3><span class="id">D2</span> 署名ブロックを入れる範囲</h3><ul><li class="rec"><b>A</b>　全50通の本文の最後に入れる（#29・#30）　<span class="star">推奨</span></li><li class=""><b>B</b>　総括の4通だけ</li><li class=""><b>C</b>　UTAGEのフッター側で一括（フッターの編集可否は未確認）</li></ul></article>
+<article class="dec"><h3><span class="id">D3</span> %name%が空のときの扱い（メール50通の1行目）</h3><ul><li class="rec"><b>A</b>　確認が済むまでは「あなたへ」固定にする（LINEと揃う）　<span class="star">推奨</span></li><li class=""><b>B</b>　登録フォームで名前を必須にして「%name%さん」のまま</li><li class=""><b>C</b>　UTAGEの差し込みに既定値を設定する（設定可否は未確認）</li></ul></article>
+<article class="dec"><h3><span class="id">D4</span> LINE②の期限表記</h3><ul><li class="rec"><b>A</b>　「今夜22時まで」のまま（実際と合い、ヨシさんの案とも同じ言い方）　<span class="star">推奨</span></li><li class=""><b>B</b>　招待状と同じ「ご予約日の翌日22時まで」に揃える</li></ul></article>
+<article class="dec"><h3><span class="id">D5</span> A短-3（3通コース）にどこまで足すか</h3><ul><li class="rec"><b>A</b>　#10の完成文（否定しなくていい／変われる可能性）だけ　<span class="star">推奨</span></li><li class=""><b>B</b>　さらに「人前であがっても、いいんです」の短い版も足す</li><li class=""><b>C</b>　A短に4通目を足す（設計変更になる）</li></ul></article>
+<article class="dec"><h3><span class="id">D6</span> LINEの署名の肩書き</h3><ul><li class="rec"><b>A</b>　「元NHKアナ ヨシより」（LINEは元NHKアナ）　<span class="star">推奨</span></li><li class=""><b>B</b>　「元NHKエグゼクティブアナウンサー ヨシより」</li></ul></article>
+<article class="dec"><h3><span class="id">D7</span> 初回配信時刻を過ぎて登録した人（Aの20時）</h3><ul><li class="rec"><b>A</b>　A-1だけ「登録後すぐ」送る（UTAGEで設定できるか要確認）　<span class="star">推奨</span></li><li class=""><b>B</b>　短い3通に振り替える</li><li class=""><b>C</b>　A-1を飛ばしてA-2から（A-2が前提を欠くので非推奨）</li></ul></article>
+<article class="dec"><h3><span class="id">D8</span> 日数の数え方</h3><ul><li class="rec"><b>A</b>　登録日（暦日・日本時間）に統一。手動ラベルは登録日に合わせて付ける　<span class="star">推奨</span></li><li class=""><b>B</b>　予約時に付けたラベルのまま運用する</li></ul></article>
+<article class="dec"><h3><span class="id">D9</span> 「60分」と「90分」</h3><ul><li class="rec"><b>A</b>　ヨシさんに確認する（総括は「気づくための60分」、flow_specは「90分」）　<span class="star">推奨</span></li><li class=""><b>B</b>　時間の言い方を本文から外す</li></ul></article>
+<article class="dec"><h3><span class="id">D10</span> 締切後に登録した人（0〜2日待ちで講座が届かない）</h3><ul><li class="rec"><b>A</b>　招待状ページ自体を「ご予約日の翌日22時」で閉じる（UTAGEで可能か要確認）　<span class="star">推奨</span></li><li class=""><b>B</b>　登録完了LINEで「講座は届きません」を案内する別文面</li><li class=""><b>C</b>　対応しない</li></ul></article>
+</section>
+<section id="s6"><h2>6　反映の手順メモ</h2><p class="note"><b>反映は今村さん／しゅーさんが行います。この指示書では、シート・UTAGE・LINE・Chatworkには何も反映・送信していません。</b></p><ol>
+<li>シートを直す：「招待状シナリオ」タブ（LINE①〜④・招待状文案・登録完了ページ文案）と、「メール講座A」「メール講座B」「メール講座C」の各タブ。各カードの「現状の文言」を検索して、同じ行の件名セルまたは本文セルを置き換えます。列の位置は資料に無いため、IDの行で探してください。</li>
+<li>直した本文をスマホで読み直す（writing_rules：スマホで本文だけのページにして見せる→OKが出てから入れる）。字数の目安（メール16字・LINE14字）と、「3行空け」「罫線」が崩れていないかも見ます。</li>
+<li>UTAGEへの反映順：①招待状ページと登録完了ページ（期限・本数）→②LINE①〜④→③メールA→B→C（件名と本文、署名）。先に期限の言い方がそろっていないと、LINEと招待状でずれるためです。</li>
+<li>設定側（チェックリスト1〜5）の確認はえりさんにお願いします。特に時刻（日本時間）、登録時点で過ぎた配信の扱い、差出人名。</li>
+<li>テスト配信で見る点：件名の置き換わり、%name%・%line_name%が残っていないか、署名の位置（罫線の下・フッターの前の3行空け）、A-1の到着時刻、LINE①の期限表記、LINE③の通知2行、ページの「ご予約日の翌日22時まで」、差出人名がヨシさんと分かるか。</li>
+<li>既存予約者への送信は、対象を手動でラベル付けしてから、既存用LINE①（#12）と複製ページ（#13）で行います。</li>
+</ol></section>
+<footer class="meta"><p>根拠ファイル：input/ 以下（yoshi_feedback.txt、mails_all.md、invite_all.md、SOURCES.md、flow_spec_1123.txt、writing_rules.txt、invite_letter_daihon_1127.md）。現状の文言の照合結果は verify.txt に残しています。</p></footer>
+</main><script>document.addEventListener('click',function(e){var b=e.target.closest('.cp');if(!b)return;var pre=b.closest('p').nextElementSibling;var t=pre.textContent;
+function ok(){var o=b.textContent;b.textContent='コピーしました';setTimeout(function(){b.textContent=o},1400)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb(t,ok)})}else{fb(t,ok)}
+function fb(t,cb){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');cb()}catch(x){}document.body.removeChild(a)}});</script></body></html>
